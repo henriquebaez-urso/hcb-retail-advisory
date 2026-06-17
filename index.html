@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HCB Retail Advisory</title>
+  <meta name="description" content="HCB Retail Advisory — estratégia, operação e performance para varejo e ativos comerciais." />
+  <meta property="og:title" content="HCB Retail Advisory" />
+  <meta property="og:description" content="Estratégia, operação e performance para varejo e ativos comerciais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://urso71.com" />
+  <style>
+    :root {
+      --bg: #07111f;
+      --panel: rgba(15, 23, 42, .86);
+      --panel2: rgba(255, 255, 255, .045);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --soft: #94a3b8;
+      --accent: #d6b253;
+      --accent2: #f0d77a;
+      --line: rgba(255,255,255,.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 18% 10%, rgba(214,178,83,.18), transparent 28%),
+        radial-gradient(circle at 84% 16%, rgba(96,165,250,.12), transparent 30%),
+        linear-gradient(135deg, #07111f 0%, #111827 58%, #1f2937 100%);
+      min-height: 100vh;
+    }
+    .wrap { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+    header {
+      padding: 26px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--text); }
+    .hero {
+      padding: 84px 0 58px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 34px;
+      align-items: end;
+    }
+    .eyebrow {
+      color: var(--accent2);
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 7.3vw, 86px);
+      line-height: .94;
+      letter-spacing: -.055em;
+      max-width: 880px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: clamp(18px, 2.1vw, 22px);
+      line-height: 1.55;
+      max-width: 780px;
+      margin: 28px 0 0;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 24px 80px rgba(0,0,0,.28);
+      backdrop-filter: blur(10px);
+    }
+    .card strong { display: block; font-size: 18px; margin-bottom: 10px; }
+    .card p { color: var(--muted); line-height: 1.6; margin: 0; }
+    section { padding: 34px 0; }
+    h2 { margin: 0 0 18px; font-size: 30px; letter-spacing: -.03em; }
+    .section-intro { color: var(--muted); font-size: 17px; line-height: 1.65; max-width: 760px; margin: -4px 0 22px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .item {
+      min-height: 170px;
+      border: 1px solid var(--line);
+      background: rgba(15, 23, 42, .58);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .item strong { display: block; margin-bottom: 10px; font-size: 17px; }
+    .item span { color: var(--muted); line-height: 1.5; }
+    .about {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .about p { color: var(--muted); font-size: 17px; line-height: 1.7; margin: 0 0 14px; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .step {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      background: var(--panel2);
+    }
+    .step b { display: block; color: var(--accent2); font-size: 24px; margin-bottom: 6px; }
+    .step span { color: var(--muted); font-size: 14px; line-height: 1.45; }
+    .contact {
+      margin: 34px 0 54px;
+      padding: 30px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(214,178,83,.16), rgba(15,23,42,.78));
+      border: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .contact p { margin: 6px 0 0; color: var(--muted); }
+    .button {
+      display: inline-block;
+      background: var(--accent2);
+      color: #0b1220;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 999px;
+      padding: 14px 22px;
+      white-space: nowrap;
+    }
+    footer { border-top: 1px solid var(--line); padding: 24px 0 34px; color: var(--soft); font-size: 14px; }
+    @media (max-width: 900px) {
+      header { align-items: flex-start; flex-direction: column; }
+      .hero, .about, .grid, .steps { grid-template-columns: 1fr; }
+      .hero { padding-top: 48px; }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">HCB Retail Advisory</div>
+    <nav aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#metodo">Método</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="eyebrow">Retail • Strategy • Performance</div>
+        <h1>Consultoria para ativos comerciais mais relevantes e eficientes.</h1>
+        <p class="lead">
+          A HCB Retail Advisory apoia negócios de varejo e ativos comerciais em diagnósticos, planos de ação,
+          estratégia comercial, operação, experiência do consumidor e melhoria de performance.
+        </p>
+      </div>
+      <aside class="card">
+        <strong>Visão prática para decisões melhores</strong>
+        <p>
+          Uma consultoria objetiva, orientada a diagnóstico, priorização e execução — conectando estratégia,
+          operação e resultado de forma simples e aplicável.
+        </p>
+      </aside>
+    </section>
+
+    <section id="servicos" class="wrap">
+      <h2>Frentes de atuação</h2>
+      <p class="section-intro">
+        Projetos sob medida para negócios que precisam entender melhor seu ativo, qualificar a oferta,
+        melhorar a operação e transformar oportunidades em plano de ação.
+      </p>
+      <div class="grid">
+        <div class="item">
+          <strong>Diagnóstico do ativo</strong>
+          <span>Análise de posicionamento, público, concorrência, vocação, pontos fortes, fragilidades e oportunidades.</span>
+        </div>
+        <div class="item">
+          <strong>Mix e comercial</strong>
+          <span>Avaliação de mix, ocupação, complementaridade, lacunas de oferta, atratividade e estratégia comercial.</span>
+        </div>
+        <div class="item">
+          <strong>Operação e experiência</strong>
+          <span>Leitura da jornada do cliente, serviços, fluxo, conveniência, atendimento e qualidade da experiência.</span>
+        </div>
+        <div class="item">
+          <strong>Performance e indicadores</strong>
+          <span>Organização de metas, indicadores, rituais de gestão e planos de ação orientados a resultado.</span>
+        </div>
+        <div class="item">
+          <strong>Reposicionamento</strong>
+          <span>Apoio na revisão de proposta de valor, comunicação, oferta, diferenciação e agenda de transformação.</span>
+        </div>
+        <div class="item">
+          <strong>Projetos especiais</strong>
+          <span>Estruturação de iniciativas específicas para varejo, serviços, gastronomia, lazer, conveniência e relacionamento.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodo" class="wrap about">
+      <div>
+        <h2>Método de trabalho</h2>
+      </div>
+      <div>
+        <p>
+          A atuação começa pela leitura clara do contexto: objetivo do projeto, realidade do negócio,
+          público-alvo, restrições, oportunidades e indicadores relevantes.
+        </p>
+        <p>
+          A partir daí, a consultoria organiza prioridades e transforma diagnóstico em recomendações práticas,
+          com plano de ação, responsáveis, sequência de implementação e critérios de acompanhamento.
+        </p>
+        <div class="steps">
+          <div class="step"><b>1</b><span>Entendimento do desafio</span></div>
+          <div class="step"><b>2</b><span>Diagnóstico e leitura de dados</span></div>
+          <div class="step"><b>3</b><span>Recomendações e plano de ação</span></div>
+          <div class="step"><b>4</b><span>Acompanhamento da execução</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="wrap contact">
+      <div>
+        <h2>Contato</h2>
+        <p>Para diagnósticos, projetos e advisory em varejo e ativos comerciais.</p>
+        <p><strong>E-mail:</strong> henrique.baez@urso71.com</p>
+      </div>
+      <a class="button" href="mailto:henrique.baez@urso71.com">Falar com a HCB Retail Advisory</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    © <span id="year"></span> HCB Retail Advisory. Todos os direitos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
